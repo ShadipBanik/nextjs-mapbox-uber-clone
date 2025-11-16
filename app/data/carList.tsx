@@ -1,0 +1,42 @@
+export const CarList = [
+  {
+    id: 1,
+    name: "UberX",
+    desc: "Affordable everyday rides",
+    price: "৳220",
+    image: "/images/uberx.png",
+    mutltiplier: 1,
+  },
+  {
+    id: 2,
+    name: "UberXL",
+    desc: "Spacious rides for groups",
+    price: "৳350",
+    image: "/images/uberxl.png",
+    mutltiplier: 1.5,
+  },
+  {
+    id: 3,
+    name: "Uber Comfort",
+    desc: "Newer cars with extra legroom",
+    price: "৳280",
+    image: "/images/comfort.png",
+    mutltiplier: 2,
+  },
+  {
+    id: 4,
+    name: "Uber Premium",
+    desc: "Luxury rides with top-rated drivers",
+    price: "৳500",
+    image: "/images/premium.png",
+    mutltiplier: 1.2,
+  },
+  {
+    id: 5,
+    name: "Uber Black SUV",
+    desc: "Luxury rides with top-rated drivers",
+    price: "৳500",
+    image: "/images/premium.png",
+    mutltiplier: 2.8,
+  },
+];

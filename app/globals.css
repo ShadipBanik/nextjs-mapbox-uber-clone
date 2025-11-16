@@ -24,3 +24,12 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+mapbox-search-listbox div{
+  --boxShadow:none
+}
+.mbx0dc97493--Results[aria-hidden="true"] * {
+  pointer-events: none !important;
+  user-select: none !important;
+  visibility: hidden !important;
+}
